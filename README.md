@@ -1,4 +1,4 @@
-# BookGuardian - Manage Books Website
+# LibroVault - Manage Books Website
 – Tools & technologies used: HTML, CSS, PHP, JS , MySql
 – Developed a machine learning system to detect deepfake images by analyzing facial features, lip sync, and unusual
 movements.
